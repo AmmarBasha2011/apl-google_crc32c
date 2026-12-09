@@ -1,20 +1,20 @@
 {
-  "name": "google_crc32c",
-  "package": "google-crc32c",
-  "version": "1.0.0",
-  "title": "مكتبة google_crc32c — مكتبة google_crc32c للغة APL للغة APL",
-  "description": "مكتبة google_crc32c للغة APL. كلمات عربية للغة APL تلف حزمة google_crc32c.",
-  "entry": "google_crc32c_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "google-crc32c"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "google_crc32c"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-google_crc32c"
+ "name": "google_crc32c",
+ "package": "google-crc32c",
+ "version": "1.0.0",
+ "title": "مكتبة google_crc32c للغة APL",
+ "description": "مكتبة google_crc32c للغة APL. كلمات عربية للغة APL تلف حزمة google_crc32c.",
+ "entry": "google_crc32c_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "google-crc32c"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "google_crc32c"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-google_crc32c"
 }
